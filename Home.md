@@ -46,9 +46,12 @@ I need 2 slots to polish both leather and canvas shoes.
 1. The machine should give an indication after polishing the shoe.
 
 Prioritize the identified design objectives
+
 |Goals|compact size|cleaning|polish(both leather and canvas)|score|
 |-----|------------|--------|-------------------------------|-----|
-
+|compact size|0|1|0|
+|cleaing|1|0|1|
+|polish(both leather and canvas)|1|0|1|
 
 
 
