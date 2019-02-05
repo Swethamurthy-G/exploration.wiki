@@ -31,7 +31,7 @@ Answers
 ## Objectives
 
 1. The size of the machine should be compact.
-1. The machine should polish both types shoes leather and canvas.
+1. The machine should polish both leather as well as canvas shoes.
 1. The shoes must be cleaned before polishing.
 
 ## Constraints
