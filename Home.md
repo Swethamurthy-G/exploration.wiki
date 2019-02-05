@@ -22,7 +22,7 @@ Answers
 1. The size of the shoe is 7.
 1. No,I dont need any music to be played while polishing.
 1. I prefer standing while polishing.
-1. Yes, I need waterproof machine.
+1. No,I don't need waterproof machine.
 1. Yes,I need power backup.
 1. Yes.I need an indication.
 1. The machine must take less than 5 minutes to polish a pair of shoe.
@@ -43,7 +43,6 @@ I need 2 slots to polish both leather and canvas shoes.
 ## Functions
 1. The machine should contsin 2 slots.
 1. It must have power backup.
-1. The machine should be waterproof.
 1. The machine should give an indication after polishing the shoe.
 
 Prioritize the identified design objectives
@@ -60,7 +59,7 @@ Problem defination 1.2
 Design a automatic shoe polishing machine of compact size.The must clean the shoes before polishing and it can polish both leather and canvas shoes.The cost of the machine should not exceed Rs.1000. and it must take less than 5 minutes to polish a pair of shoe.
 
 Problem defination 1.3
-Design a automatic waterproof shoe polishing machine of compact size with two slots.The machine must clean the shoes before polishing and it can polish both leather and canvas shoes.The cost of the machine should not exceed Rs.1000. and it must take less than 5 minutes to polish a pair of shoe.
+Design a automatic shoe polishing machine of compact size with two slots.The machine must clean the shoes before polishing and it can polish both leather and canvas shoes.The cost of the machine should not exceed Rs.1000. and it must take less than 5 minutes to polish a pair of shoe.The machine must give an indication after shoe polishing and it must have power backup.
 
 
 
