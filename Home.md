@@ -49,11 +49,9 @@ Prioritize the identified design objectives
 
 |Goals|compact size|cleaning|polish(both leather and canvas)|score|
 |-----|------------|--------|-------------------------------|-----|
-|compact size|0|1|0|
-|cleaing|1|0|1|
-|polish(both leather and canvas)|1|0|1|
-
-
+|compact size|***|1|1|
+|cleaing|0|***|1|
+|polish(both leather and canvas)|0|0|***|
 
 Problem defination 1.1
 Design a automatic shoe polishing machine of compact size.The machine must clean the shoes before polishing and it can polish both leather and canvas shoes.
