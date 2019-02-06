@@ -1,6 +1,10 @@
-NEED STATEMENT:AUTOMATIC SHOE POLISHING MACHINE
+## NEED STATEMENT:AUTOMATIC SHOE POLISHING MACHINE
 
-Questions
+### designers:engineers
+### users:customers
+### clients:owners.
+
+### Questions
 1. What should be the cost of the machine?
 1. What should be size of the machine?
 1. Do you want to clean the shoes before polishing?
@@ -13,54 +17,65 @@ Questions
 1. Do you need any indication during and after shoe polishing?
 1. How much time it should take to polish a pair of shoes?
 1. How many slots do you need to polish both leather and canvas shoes?
+1. What should be weight of the machine?
+1. What should be the height of the machine?
 
-Answers
-1. The cost of machine should not excced Rs.10000.
+### Answers
+1. The machine should be cost efficient.
 1. The size of the machine should be compact.
 1. Yes,I need to clean the shoes before polishing.
 1. We wear both leather and canvas shoes.
 1. The size of the shoe is 7 to 9.
 1. No,I don't need any music to be played while polishing.
 1. I prefer standing while polishing.
-1. No,I don't need waterproof machine.
+1. Yes,I need waterproof machine.
 1. Yes,I need power backup.
 1. Yes,I need an indication after the finishing the polish.
-1. The machine must take less than 5 minutes to polish a pair of shoe.
+1. The machine must take less than 10 minutes to polish a pair of shoe.
 1. I need 2 slots to polish both leather and canvas shoes.
+1. The machine should not weigh more than 20 kg.
+1. The machine should have height less than 7 feet.
 
 ## Objectives
 
 1. The size of the machine should be compact.
-1. The machine should polish both leather as well as canvas shoes.
-1. The shoes must be cleaned before polishing.
+1. It reduces the time of operation.
+1. It must have power backup.
+1. The machine should be waterproof.
+1. The machine should be user friendly.
+1. The low cost of machine.
+
 
 ## Constraints
 
-1. The cost of the machine should not exceed Rs.10000.
-1. The machine must take less than 5 minutes to polish a pair of shoe.
-1. The shoe size is in between 7 to 9.
+1. The machine must take less than 10 minutes to polish a pair of shoe.
+1. The shoe size must be in between 7 to 9.
+1. The machine should not weigh more than 20 kg.
+1. The machine should have height less than 7 feet.
 
 ## Functions
 1. The machine contain 2 slots.
-1. It have power backup.
 1. The machine gives an indication after polishing the shoe.
+1. The shoe must be cleaned before polishing.
+1. Machine polishes both leather and canvas shoes.
 
 Prioritize the identified design objectives
 
-|Goals|compact size|cleaning|polish(both leather and canvas)|score|
-|-----|------------|--------|-------------------------------|-----|
-|compact size|***|1|1|2|
-|cleaning|0|***|1|1|
-|polish(both leather and canvas)|0|0|***|0|
+|Goals|compact size|low cost |user friendly|power backup|score|
+|-----|------------|--------|--------------|----------------|-----|
+|compact size|***|1|1|1|2|
+|low cost |0|***|1|1|2|
+|User friendly|0|0|***|1|1|
+|power backup|0|0|0|***|0|
 
 Problem defination 1.1
-Design a automatic shoe polishing machine of compact size. The machine must clean the shoes before polishing and it can polish both leather and canvas shoes.
+Design a automatic shoe polishing machine of compact size. The machine should be cost efficient and user friendly.The machine should have power backup.
 
 Problem defination 1.2
-Design a automatic shoe polishing machine of compact size.It must clean the shoes before polishing and it can polish both leather and canvas shoes.The cost of the machine should not exceed Rs.10000. And it must take less than 5 minutes to polish a pair of shoes.
+Design a automatic shoe polishing machine of compact size.The machine should be cost efficient and user friendly. The should must take less than 10 minutes to polish a pair of shoes , weight of the machine should be less than 20 kg and height of the machine should be less than 7 feet.
 
 Problem defination 1.3
-Design a automatic shoe polishing machine of compact size with two slots.The machine must clean the shoes before polishing and it can polish both leather and canvas shoes.The cost of the machine should not exceed Rs.10000. and it must take less than 5 minutes to polish a pair of shoes.The machine gives an indication after shoe polishing and it have power backup.
+Design a automatic shoe polishing machine of compact size with two slots.The machine must clean the shoes before polishing and it can polish both leather and canvas shoes.The machine should be cost efficient and user friendly and it must take less than 10 minutes to polish a pair of shoes.The machine must gives an indication after shoe polishing and it must have power backup.
 
 
 
