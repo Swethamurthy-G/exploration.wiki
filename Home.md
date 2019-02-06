@@ -1,9 +1,9 @@
 ## NEED STATEMENT:AUTOMATIC SHOE POLISHING MACHINE
 A hotel at hubballi is interested in putting up an automatic shoe polisher as a part of their service to the customers. Unfortunately the existing solutions are quite costly and are asking you to make ready made one at lower price. 
 
- ### designers:engineers
+### designers:engineers
 ###  users:customers
-###  clients:owners.
+###  clients:owners of hotel.
 
 ### Questions
 1. What should be the cost of the machine?
@@ -63,7 +63,7 @@ A hotel at hubballi is interested in putting up an automatic shoe polisher as a 
 # Prioritize the identified design objectives(Pair-wise Comparision Chart)
 |Goals|compact size|low cost |user friendly|power backup|score|
 |-----|------------|--------|--------------|----------------|-----|
-|compact size|***|1|1|1|2|
+|compact size|***|1|1|1|3|
 |low cost |0|***|1|1|2|
 |User friendly|0|0|***|1|1|
 |power backup|0|0|0|***|0|
