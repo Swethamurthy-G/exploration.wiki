@@ -1,5 +1,5 @@
 ## NEED STATEMENT:AUTOMATIC SHOE POLISHING MACHINE
-A hotel at hubballi is interested in putting up an automatic shoe polisher as a part of their service to the customers. Unfortunately the existing solutions are quite costly and are asking you to make ready made one at lower price. 
+A hotel at hubballi is interested in putting up an automatic shoe polishing machine as a part of their service to the customers. Unfortunately the existing solutions are quite costly and are asking you to make ready made one at lower price. 
 
 ### designers:engineers
 ###  users:customers
@@ -68,13 +68,13 @@ A hotel at hubballi is interested in putting up an automatic shoe polisher as a 
 |User friendly|0|0|***|1|1|
 |power backup|0|0|0|***|0|
 
-###  Problem defination version:1.1
+###  Problem definition version:1.1
 Design a automatic shoe polishing machine of compact size. The machine should be cost efficient and user friendly.The machine should have power backup.
 
 ###  Problem definition version: 1.2
 Design a automatic shoe polishing machine of compact size.The machine should be cost efficient and user friendly. The should must take less than 10 minutes to polish a pair of shoes , weight of the machine should be less than 20 kg and height of the machine should be less than 7 feet.
 
-###  Problem defination version:1.3
+###  Problem definition version:1.3
 Design a automatic shoe polishing machine of compact size with two slots.The machine must clean the shoes before polishing and it can polish both leather and canvas shoes.The machine should be cost efficient and user friendly and it must take less than 10 minutes to polish a pair of shoes.The machine must gives an indication after shoe polishing and it must have power backup.
 
 
