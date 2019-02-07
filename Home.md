@@ -70,7 +70,7 @@ A hotel at hubballi is interested in putting up an automatic shoe polishing mach
 |maintain the quality of leather shoe|0|0|0|***|0|
 
 ###  Problem definition version:1.1
-Design a automatic shoe polishing machine of compact size. It should maintain the quality of leather shoe.The machine should be cost efficient and able hand free operation.
+Design a automatic shoe polishing machine of compact size. It should maintain the quality of leather shoe.The machine should be cost efficient and enable hand free operation.
 
 ###  Problem definition version: 1.2
 Design a automatic shoe polishing machine of compact size.The machine should be cost efficient and enable hand free operation. It must take less than 10 minutes to polish a pair of shoe, weight of the machine should be less than 20 kg and height of the machine should be less than 4 feet.
