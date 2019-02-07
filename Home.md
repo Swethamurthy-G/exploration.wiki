@@ -28,7 +28,7 @@ A hotel at hubballi is interested in putting up an automatic shoe polishing mach
 1. The size of the shoe is 7 to 9.
 1. No, I don't need any music to be played while polishing.
 1. I prefer standing while polishing.
-1. No, I need waterproof machine.
+1. No, I do not need waterproof machine.
 1. Yes, I need an indication after the finishing the polish.
 1. The machine must take less than 10 minutes to polish a pair of shoe.
 1. I need 2 slots to polish both leather and canvas shoes.
