@@ -6,19 +6,21 @@ A hotel at hubballi is interested in putting up an automatic shoe polishing mach
 ###  clients:owners of hotel.
 
 ### Questions
-1. What should be the cost of the machine?
-1. What should be size of the machine?
-1. Do you want to clean the shoes before polishing?
-1. What type of shoes do you wear?
-1. What is the your shoe size?
-1. Do you want any music to be played while polishing?
-1. Do you prefer to stand or to sit during polishing?
-1. Do you want a water proof machine?
-1. Do you need any indication during and after shoe polishing?
-1. How much time it should take to polish a pair of shoes?
-1. How many slots do you need to polish both leather and canvas shoes?
-1. What should be weight of the machine?
-1. What should be the height of the machine?
+|SL.NO|Questions such as|The question helps the |
+|-----|-----------------|-----------------------|
+|1|What should be the cost of the machine?|.|
+|2|What should be size of the machine?|.|
+|3|Do you want to clean the shoes before polishing?|.|
+|4|What type of shoes do you wear?|.|
+|5|What is the your shoe size?|.|
+|6|Do you want any music to be played while polishing?|.|
+|7|Do you prefer to stand or to sit during polishing?|.|
+|8|Do you want a water proof machine?|.|
+|9|Do you need any indication during and after shoe polishing?|.|
+|10|How much time it should take to polish a pair of shoes?|.|
+|11|How many slots do you need to polish both leather and canvas shoes?|.|
+|12|What should be weight of the machine?|.|
+|13|What should be the height of the machine?|.|
 
 ### Answers
 1. The machine should be cost efficient.
