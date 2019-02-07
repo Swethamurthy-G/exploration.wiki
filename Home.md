@@ -22,20 +22,6 @@ A hotel at hubballi is interested in putting up an automatic shoe polishing mach
 |12|What should be weight of the machine?| The machine should not weigh more than 20 kg.|
 |13|What should be the height of the machine?|The machine should have height of 4 feet.|
 
-### Answers
-1. The machine should be cost efficient.
-1. The size of the machine should be compact.
-1. Yes, I need to clean the shoes before polishing.
-1. We wear both leather and canvas shoes.
-1. The size of the shoe is 7 to 9.
-1. No, I don't need any music to be played while polishing.
-1. I prefer standing while polishing.
-1. No, I do not need waterproof machine.
-1. Yes, I need an indication after the finishing the polish.
-1. The machine must take less than 10 minutes to polish a pair of shoe.
-1. I need 2 slots to polish both leather and canvas shoes.
-1. The machine should not weigh more than 20 kg.
-1. The machine should have height of 4 feet.
 
 ## Identify client's Objectives
 |SI.NO|Objectives|
