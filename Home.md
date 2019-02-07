@@ -37,14 +37,16 @@ A hotel at hubballi is interested in putting up an automatic shoe polishing mach
 1. The machine should not weigh more than 20 kg.
 1. The machine should have height of 4 feet.
 
-## Objectives
-1. It polishes the shoes with perfect shine.
-1. The size of the machine is compact.
-1. It reduces the time of operation.
-1. The machine makes less noise.
-1. It must not involve any hand operation.
-1. The low cost of machine.
-1. It will not harm leather shoes as the coefficient of friction of the brushes will be less than 0.5.
+## Identify client's Objectives
+|SI.NO|Objectives|
+|-----|----------|
+|1.|It polishes the shoes with perfect shine.|
+|1.|The size of the machine is compact.|
+|1.|It reduces the time of operation.|
+|1.|The machine makes less noise.|
+|1.|It must not involve any hand operation.|
+|1.|The low cost of machine.|
+|1.|It will not harm leather shoes as the coefficient of friction of the brushes will be less than 0.5.|
 
 
 ## Constraints
@@ -59,7 +61,6 @@ A hotel at hubballi is interested in putting up an automatic shoe polishing mach
 1. The machine gives an indication after polishing the shoe.
 1. The shoe must be cleaned before polishing.
 1. Machine should give an indication after completing the wax.
-1. It has power backup.
 1. The machine can move around.
 1. It has got 4 colors of wax.
 
@@ -78,7 +79,7 @@ Design a automatic shoe polishing machine of compact size. It should maintain th
 Design a automatic shoe polishing machine of compact size.The machine should be cost efficient and enable hand free operation. It must take less than 10 minutes to polish a pair of shoe, weight of the machine should be less than 20 kg and height of the machine should be less than 4 feet.
 
 ###  Problem definition version:1.3
-Design a automatic shoe polishing machine of compact size The machine should be cost efficient and enable hand free operation . It must take less than 10 minutes to polish a pair of shoes,weight of the machine should be less than 20 kg and height of the machine should be less than 4 feet .The machine must gives an indication after shoe polishing and it must have power backup.The shoe must be cleaned before polishing and it has got 4 color of wax.
+Design a automatic shoe polishing machine of compact size The machine should be cost efficient and enable hand free operation . It must take less than 10 minutes to polish a pair of shoes,weight of the machine should be less than 20 kg and height of the machine should be less than 4 feet .The machine must gives an indication after shoe polishing .The shoe must be cleaned before polishing and it has got 4 color of wax.
 
 
 
