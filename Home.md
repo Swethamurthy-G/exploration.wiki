@@ -8,19 +8,19 @@ A hotel at hubballi is interested in putting up an automatic shoe polishing mach
 ### Questions
 |SL.NO|Questions such as|The question helps the |
 |-----|-----------------|-----------------------|
-|1|What should be the cost of the machine?|.|
-|2|What should be size of the machine?|.|
-|3|Do you want to clean the shoes before polishing?|.|
-|4|What type of shoes do you wear?|.|
-|5|What is the your shoe size?|.|
-|6|Do you want any music to be played while polishing?|.|
-|7|Do you prefer to stand or to sit during polishing?|.|
-|8|Do you want a water proof machine?|.|
-|9|Do you need any indication during and after shoe polishing?|.|
-|10|How much time it should take to polish a pair of shoes?|.|
-|11|How many slots do you need to polish both leather and canvas shoes?|.|
-|12|What should be weight of the machine?|.|
-|13|What should be the height of the machine?|.|
+|1|What should be the cost of the machine?|The machine should be cost efficient.|
+|2|What should be size of the machine?|The size of the machine should be compact.|
+|3|Do you want to clean the shoes before polishing?|Yes, I need to clean the shoes before polishing.|
+|4|What type of shoes do you wear?|We wear both leather and canvas shoes.|
+|5|What is the your shoe size?|The size of the shoe is 7 to 9.|
+|6|Do you want any music to be played while polishing?| No, I don't need any music to be played while polishing.|
+|7|Do you prefer to stand or to sit during polishing?| I prefer standing while polishing.|
+|8|Do you want a water proof machine?|No, I do not need waterproof machine.|
+|9|Do you need any indication during and after shoe polishing?|Yes, I need an indication after the finishing the polish.|
+|10|How much time it should take to polish a pair of shoes?|The machine must take less than 10 minutes to polish a pair of shoe.|
+|11|How many slots do you need to polish both leather and canvas shoes?|I need 2 slots to polish both leather and canvas shoes.|
+|12|What should be weight of the machine?| The machine should not weigh more than 20 kg.|
+|13|What should be the height of the machine?|The machine should have height of 4 feet.|
 
 ### Answers
 1. The machine should be cost efficient.
@@ -41,12 +41,12 @@ A hotel at hubballi is interested in putting up an automatic shoe polishing mach
 |SI.NO|Objectives|
 |-----|----------|
 |1.|It polishes the shoes with perfect shine.|
-|1.|The size of the machine is compact.|
-|1.|It reduces the time of operation.|
-|1.|The machine makes less noise.|
-|1.|It must not involve any hand operation.|
-|1.|The low cost of machine.|
-|1.|It will not harm leather shoes as the coefficient of friction of the brushes will be less than 0.5.|
+|2.|The size of the machine is compact.|
+|3.|It reduces the time of operation.|
+|4.|The machine makes less noise.|
+|5.|It must not involve any hand operation.|
+|6.|The low cost of machine.|
+|7.|It will not harm leather shoes as the coefficient of friction of the brushes will be less than 0.5.|
 
 
 ## Constraints
