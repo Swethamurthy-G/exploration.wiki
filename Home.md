@@ -42,7 +42,7 @@ A hotel at hubballi is interested in putting up an automatic shoe polishing mach
 1. The machine makes less noise.
 1. It must not involve any hand operation.
 1. The low cost of machine.
-1. It should not harm leather shoes as the coefficient of friction of the brushes will be less than 0.5.
+1. It will not harm leather shoes as the coefficient of friction of the brushes will be less than 0.5.
 
 
 ## Constraints
