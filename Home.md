@@ -14,7 +14,6 @@ A hotel at hubballi is interested in putting up an automatic shoe polishing mach
 1. Do you want any music to be played while polishing?
 1. Do you prefer to stand or to sit during polishing?
 1. Do you want a water proof machine?
-1. Do you need power backup?
 1. Do you need any indication during and after shoe polishing?
 1. How much time it should take to polish a pair of shoes?
 1. How many slots do you need to polish both leather and canvas shoes?
@@ -30,21 +29,20 @@ A hotel at hubballi is interested in putting up an automatic shoe polishing mach
 1. No, I don't need any music to be played while polishing.
 1. I prefer standing while polishing.
 1. Yes, I need waterproof machine.
-1. Yes, I need power backup.
 1. Yes, I need an indication after the finishing the polish.
 1. The machine must take less than 10 minutes to polish a pair of shoe.
 1. I need 2 slots to polish both leather and canvas shoes.
 1. The machine should not weigh more than 20 kg.
-1. The machine should have height less than 7 feet.
+1. The machine should have height of 4 feet.
 
 ## Objectives
-
-1. The size of the machine should be compact.
+1. It polishes the shoes with perfect shine.
+1. The size of the machine is compact.
 1. It reduces the time of operation.
-1. It must have power backup.
-1. The machine should be waterproof.
-1. The machine should be user friendly.
+1. The machine makes less noise.
+1. It must not involve any hand operation.
 1. The low cost of machine.
+1. It should not harm leather shoes as the coefficient of friction of the brushes will be less than 0.5.
 
 
 ## Constraints
@@ -52,13 +50,16 @@ A hotel at hubballi is interested in putting up an automatic shoe polishing mach
 1. The machine must take less than 10 minutes to polish a pair of shoe.
 1. The shoe size must be in between 7 to 9.
 1. The machine should not weigh more than 20 kg.
-1. The machine should have height less than 7 feet.
+1. The machine has a height of 4 feet.
+1. It cannot be exposed to rain.
 
 ## Functions
-1. The machine contain 2 slots.
 1. The machine gives an indication after polishing the shoe.
 1. The shoe must be cleaned before polishing.
-1. Machine polishes both leather and canvas shoes.
+1. Machine should give an indication after completing the wax.
+1. It has power backup.
+1. The machine can move around.
+1. It has got 4 colors of wax.
 
 # Prioritize the identified design objectives(Pair-wise Comparision Chart)
 |Goals|compact size|low cost |user friendly|power backup|score|
