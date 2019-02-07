@@ -51,7 +51,7 @@ A hotel at hubballi is interested in putting up an automatic shoe polishing mach
 1. The shoe size must be in between 7 to 9.
 1. The machine should not weigh more than 20 kg.
 1. The machine has a height of 4 feet.
-1. It cannot be exposed to rain.
+1. It should be kept away from water.
 
 ## Functions
 1. The machine gives an indication after polishing the shoe.
