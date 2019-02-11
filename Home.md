@@ -38,6 +38,15 @@ A hotel at hubballi is interested in putting up an automatic shoe polishing mach
 Design a automatic shoe polishing machine of compact size. It should maintain the quality of leather shoe.The machine should be cost efficient and enable hand free operation.
 
 
+# Prioritize the identified design objectives(Pair-wise Comparision Chart)
+|Goals|compact size|low cost |hand free operation|maintain the quality of leather shoe|score|
+|-----|------------|--------|--------------|----------------|-----|
+|compact size|***|1|1|0|3|
+|low cost |0|***|1|1|2|
+|hand free operation|0|0|***|1|1|
+|maintain the quality of leather shoe|0|1|0|***|0|
+
+
 ## Constraints
 
 1. The machine must take less than 10 minutes to polish a pair of shoe.
@@ -60,13 +69,4 @@ Design a automatic shoe polishing machine of compact size.The machine should be 
 ###  Problem definition version:1.3
 Design a automatic shoe polishing machine of compact size The machine should be cost efficient and enable hand free operation . It must take less than 10 minutes to polish a pair of shoes,weight of the machine should be less than 20 kg and height of the machine should be less than 4 feet .The machine must gives an indication after shoe polishing .The shoe must be cleaned before polishing and it has got 4 color of wax.
 
-
-
-# Prioritize the identified design objectives(Pair-wise Comparision Chart)
-|Goals|compact size|low cost |hand free operation|maintain the quality of leather shoe|score|
-|-----|------------|--------|--------------|----------------|-----|
-|compact size|***|1|1|1|3|
-|low cost |0|***|1|1|2|
-|hand free operation|0|0|***|1|1|
-|maintain the quality of leather shoe|0|0|0|***|0|
 
