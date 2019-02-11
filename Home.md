@@ -20,7 +20,7 @@ A hotel at hubballi is interested in putting up an automatic shoe polishing mach
 |10|How much time it should take to polish a pair of shoes?|The machine must take less than 10 minutes to polish a pair of shoe.|
 |11|How many slots do you need to polish both leather and canvas shoes?|I need 2 slots to polish both leather and canvas shoes.|
 |12|What should be weight of the machine?| The machine should not weigh more than 20 kg.|
-|13|What should be the height of the machine?|The machine should have height of 4 feet.|
+|13|What should be the height of the machine?|The machine should have height of 2 feet.|
 
 
 ## Identify client's Objectives
