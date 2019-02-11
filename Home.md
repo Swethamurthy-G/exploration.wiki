@@ -34,18 +34,23 @@ A hotel at hubballi is interested in putting up an automatic shoe polishing mach
 |6.|The low cost of machine.|
 |7.|It will not harm leather shoes as the coefficient of friction of the brushes will be less than 0.5.|
 
-###  Problem definition version:1.1
-Design a automatic shoe polishing machine of compact size. It should maintain the quality of leather shoe.The machine should be cost efficient and enable hand free operation.
-
 
 # Prioritize the identified design objectives(Pair-wise Comparision Chart)
 |Goals|compact size|low cost |hand free operation|maintain the quality of leather shoe|score|
 |-----|------------|--------|--------------|----------------|-----|
-|compact size|***|1|1|0|3|
+|compact size|***|1|1|0|2|
 |low cost |0|***|1|1|2|
 |hand free operation|0|0|***|1|1|
-|maintain the quality of leather shoe|0|1|0|***|0|
+|maintain the quality of leather shoe|0|1|0|***|1|
 
+## Rank the objectives in order of decreasing value of importance and the list is
+ 1. The machine should maintain the quality of leather shoe.
+ 1. The should be enable the hand free operation.
+ 1. The machine should be of compact size.
+ 1. The low cost of machine.
+
+##  Problem definition version:1.1
+Design a automatic shoe polishing machine of compact size. It should maintain the quality of leather shoe.The machine should be cost efficient and enable hand free operation.
 
 ## Constraints
 
