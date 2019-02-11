@@ -68,8 +68,10 @@ Design a automatic shoe polishing machine of compact size.The machine should be 
 ## Functions
 1. The machine gives an indication after polishing the shoe.
 1. The shoe must be cleaned before polishing.
+1. Improves the quality of polishing and shining of the shoes.
 1. Machine should give an indication after completing the wax.
-1. The machine can move around.
+1. Reduces the time of operation.
+1. To combining the operation like cleaning and polishing at one place.
 1. It has got different colors of wax.
 
 ###  Problem definition version:1.3
