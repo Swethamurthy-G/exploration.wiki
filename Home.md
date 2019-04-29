@@ -19,7 +19,7 @@ A hotel at hubballi is interested in putting up an automatic shoe polishing mach
 |9|Do you need any indication during and after shoe polishing?|Yes, I need an indication after the finishing the polish.|
 |10|How much time it should take to polish a pair of shoes?|The machine must take less than 10 minutes to polish a pair of shoe.|
 |11|How many slots do you need to polish both leather and canvas shoes?|I need 2 slots to polish both leather and canvas shoes.|
-|12|What should be weight of the machine?| The machine should not weigh more than 20 kg.|
+|12|What should be weight of the machine?| The machine should not weigh more than 4 kg.|
 |13|What should be the height of the machine?|The machine should have height of 2 feet.|
 
 
@@ -56,13 +56,13 @@ Design a automatic shoe polishing machine of compact size. It should maintain th
 
 1. The machine must take less than 10 minutes to polish a pair of shoes.
 1. The shoe size must be in between 7 to 9.
-1. The machine should not weigh more than 10 kg.
-1. The machine has a height of 3 feet.
+1. The machine should not weigh more than 4 kg.
+1. The machine has a height of 2 feet.
 1. It should be kept away from water.
-1. It should cost less than Rs7000/-.
+1. It should cost less than Rs4000/-.
 
 ###  Problem definition version: 1.2
-Design a automatic shoe polishing machine of compact size.The machine should be cost efficient and enable hand free operation. It must take less than 10 minutes to polish a pair of shoes, weight of the machine should be less than 10 kg and height of the machine should be less than 3 feet.
+Design a automatic shoe polishing machine of compact size.The machine should be cost efficient and enable hand free operation. It must take less than 5 minutes to polish a pair of shoes, weight of the machine should be less than 10 kg and height of the machine should be less than 2 feet.
 
 
 ## Functions
@@ -75,6 +75,6 @@ Design a automatic shoe polishing machine of compact size.The machine should be 
 1. It has got different colors of wax.
 
 ###  Problem definition version:1.3
-Design a automatic shoe polishing machine of compact size The machine should be cost efficient and enable hand free operation . It must take less than 10 minutes to polish a pair of shoes,weight of the machine should be less than 10 kg and height of the machine should be less than 3 feet .The machine must gives an indication after shoe polishing .The shoe must be cleaned before polishing and it has got different colors of wax.
+Design a automatic shoe polishing machine of compact size The machine should be cost efficient and enable hand free operation . It must take less than 5 minutes to polish a pair of shoes,weight of the machine should be less than 4 kg and height of the machine should be less than 2 feet .The machine must gives an indication after shoe polishing .The shoe must be cleaned before polishing and it has got different colors of wax.
 
 
